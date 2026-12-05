@@ -1,3 +1,2 @@
-- Check out my [OSS Insight Data](https://ossinsight.io/analyze/jdegand).
 - Explore my latest work and estimated coding proficiency at [GitRoll](https://gitroll.io/scan).
 - Email Me at <jdegandgithub@outlook.com>
